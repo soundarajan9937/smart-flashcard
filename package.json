@@ -1,0 +1,22 @@
+{
+  "name": "ai-powered-smart-flashcard-and-quiz-learning-system",
+  "version": "2.0.0",
+  "description": "Open-access, database-free AI Flashcard & Quiz Learning Mobile App (PWA + Express JSON Storage + Google Gemini)",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "pwa",
+    "mobile-app",
+    "flashcard",
+    "quiz",
+    "gemini",
+    "ai",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC"
+}
